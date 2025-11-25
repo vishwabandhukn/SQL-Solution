@@ -1,3 +1,2 @@
 INSERT INTO departments (name) VALUES
 ('Engineering'), ('HR'), ('Sales'), ('Product');
-... (trimmed for brevity) ...
